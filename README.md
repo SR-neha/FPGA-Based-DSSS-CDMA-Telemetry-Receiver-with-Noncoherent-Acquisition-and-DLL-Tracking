@@ -1,0 +1,2 @@
+# FPGA-Based-DSSS-CDMA-Telemetry-Receiver-with-Noncoherent-Acquisition-and-DLL-Tracking
+A configurable FPGA-based DSSS-CDMA digital receiver featuring DDS-based carrier compensation, LFSR-based PN generation, parallel Early-Prompt-Late correlation, noncoherent code acquisition, and DLL-based code-phase tracking. Includes RTL optimization, functional simulation, and Vivado timing and resource analysis for a Zynq-7020 target.
